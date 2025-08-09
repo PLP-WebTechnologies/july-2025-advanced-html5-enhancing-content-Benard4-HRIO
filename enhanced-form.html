@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced HTML5 Form Demonstration</title>
+    </head>
+<body>
+    <header>
+        <h1>Enhanced HTML5 Demonstration</h1>
+        <p>This page showcases HTML5 features including lists, tables, media, and forms with validation.</p>
+    </header>
+
+    <section id="lists-section">
+        <h2>HTML Lists Demonstration</h2>
+        
+        <article>
+            <h3>Unordered List (Features)</h3>
+            <ul>
+                <li>First installation</li>
+                <li>More bandwidth</li>
+                <li>Better pricing</li>
+                <li>Constant support</li>
+            </ul>
+        </article>
+        
+        <article>
+            <h3>Ordered List (Steps to Complete)</h3>
+            <ol>
+                <li>Review all sections</li>
+                <li>Fill out the form completely</li>
+                <li>Ensure all required fields are valid</li>
+                <li>Submit your information</li>
+                <li>Wait for confirmation</li>
+            </ol>
+        </article>
+        
+        <article>
+            <h3>Description List (Form Terms)</h3>
+            <dl>
+                <dt>required</dt>
+                <dd>Field must be completed before submission</dd>
+                
+                <dt>pattern</dt>
+                <dd>Field must match specified regular expression</dd>
+                
+                <dt>minlength</dt>
+                <dd>Field must contain at least specified characters</dd>
+            </dl>
+        </article>
+    </section>
+
+    <section id="tables-section">
+        <h2>HTML Tables Demonstration</h2>
+        
+        <table>
+            <caption>Sample Product Comparison</caption>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Basic Plan</th>
+                    <th>Standard Plan</th>
+                    <th>Premium Plan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Speed</td>
+                    <td>3Mbps</td>
+                    <td>5Mbps</td>
+                    <td>10Mbps</td>
+                </tr>
+                <tr>
+                    <td>Users</td>
+                    <td>3</td>
+                    <td>6</td>
+                    <td>Unlimited</td>
+                </tr>
+                <tr>
+                    <td>Support</td>
+                    <td>Email only</td>
+                    <td>Email Chat</td>
+                    <td>24/7 Priority</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td>Price</td>
+                    <td>1500 Ksh/month</td>
+                    <td>2500 Ksh/month</td>
+                    <td>5000 Ksh/month</td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <section id="media-section">
+        <h2>HTML Media Demonstration</h2>
+        
+        <article>
+            <h3>Image Example</h3>
+            <figure>
+                <img src="https://www.pexels.com/photo/a-miniature-shopping-cart-and-smartphone-on-macbook-laptop-6214479/" alt="Sample placeholder image">
+                <figcaption>Sample image with placeholder service</figcaption>
+            </figure>
+        </article>
+        
+        <article>
+            <h3>Video Example</h3>
+            <video controls poster="https://via.placeholder.com/800x450">
+                <source src="sample.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <p>Sample video placeholder (no actual video file)</p>
+        </article>
+        
+        <article>
+            <h3>Audio Example</h3>
+            <audio controls>
+                <source src="sample.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <p>Sample audio placeholder (no actual audio file)</p>
+        </article>
+    </section>
+
+    <section id="form-section">
+        <h2>HTML5 Form with Validation</h2>
+        
+        <form id="registration-form" novalidate>
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <label for="fullname">Full Name (required)</label>
+                <input type="text" id="fullname" name="fullname" required minlength="3" 
+                       placeholder="Enter your full name" autocomplete="name">
+                
+                <label for="email">Email (required)</label>
+                <input type="email" id="email" name="email" required 
+                       placeholder="your.email@example.com" autocomplete="email">
+                
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" 
+                       placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                       title="Please enter a phone number in the format: 123-456-7890">
+                
+                <label for="birthdate">Date of Birth</label>
+                <input type="date" id="birthdate" name="birthdate" max="2025-01-01">
+                
+                <label for="age">Age (readonly, calculated)</label>
+                <input type="number" id="age" name="age" readonly>
+            </fieldset>
+            
+            <fieldset>
+                <legend>Account Details</legend>
+                
+                <label for="username">Username (required)</label>
+                <input type="text" id="username" name="username" required minlength="4" 
+                       placeholder="Choose a username" autocomplete="username">
+                
+                <label for="password">Password (required)</label>
+                <input type="password" id="password" name="password" required minlength="8"
+                       placeholder="Create a password" autocomplete="new-password">
+                
+                <label for="password-confirm">Confirm Password (required)</label>
+                <input type="password" id="password-confirm" name="password-confirm" required
+                       placeholder="Re-enter your password" autocomplete="new-password">
+                
+                <label for="security-question">Security Question</label>
+                <select id="security-question" name="security-question">
+                    <option value="">Select a security question</option>
+                    <option value="pet">What was your first pet's name?</option>
+                    <option value="school">What elementary school did you attend?</option>
+                    <option value="city">In what city were you born?</option>
+                </select>
+                
+                <label for="security-answer">Security Answer</label>
+                <input type="text" id="security-answer" name="security-answer"
+                       placeholder="Your answer" disabled>
+            </fieldset>
+            
+            <fieldset>
+                <legend>Preferences</legend>
+                
+                <div class="checkbox-group">
+                    <label class="inline-label">Communication Preferences:</label><br>
+                    <input type="checkbox" id="email-pref" name="communication" value="email" checked>
+                    <label for="email-pref" class="inline-label">Email</label>
+                    
+                    <input type="checkbox" id="sms-pref" name="communication" value="sms">
+                    <label for="sms-pref" class="inline-label">SMS</label>
+                    
+                    <input type="checkbox" id="push-pref" name="communication" value="push">
+                    <label for="push-pref" class="inline-label">Push Notifications</label>
+                </div>
+                
+                <div class="radio-group">
+                    <label class="inline-label">Membership Level:</label><br>
+                    <input type="radio" id="basic" name="membership" value="basic" checked>
+                    <label for="basic" class="inline-label">Basic</label>
+                    
+                    <input type="radio" id="standard" name="membership" value="standard">
+                    <label for="standard" class="inline-label">Standard</label>
+                    
+                    <input type="radio" id="premium" name="membership" value="premium">
+                    <label for="premium" class="inline-label">Premium</label>
+                </div>
+                
+                <label for="theme">Theme Color</label>
+                <input type="color" id="theme" name="theme" value="#3498db">
+                
+                <label for="volume">Notification Volume</label>
+                <input type="range" id="volume" name="volume" min="0" max="100" value="50">
+            </fieldset>
+            
+            <fieldset>
+                <legend>Additional Information</legend>
+                
+                <label for="bio">Biography</label>
+                <textarea id="bio" name="bio" rows="4" 
+                          placeholder="Tell us about yourself"></textarea>
+                
+                <label for="website">Website URL</label>
+                <input type="url" id="website" name="website" 
+                       placeholder="https://example.com">
+                
+                <label for="resume">Upload Resume (PDF only)</label>
+                <input type="file" id="resume" name="resume" accept=".pdf">
+            </fieldset>
+            
+            <fieldset>
+                <legend>Terms and Submission</legend>
+                
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms" class="inline-label">I agree to the terms and conditions (required)</label><br>
+                
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <label for="newsletter" class="inline-label">Subscribe to our newsletter</label>
+                
+                <div style="margin-top: 20px;">
+                    <button type="submit">Submit Form</button>
+                    <button type="reset">Reset Form</button>
+                </div>
+            </fieldset>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Enhanced HTML5 Form Demonstration. All rights reserved.</p>
+        <address>
+            Contact: <a href="mailto:info@example.com">info@example.com</a>
+        </address>
+    </footer>
+
+    <script>
+        // Simple script to enable security answer field when question is selected
+        document.getElementById('security-question').addEventListener('change', function() {
+            document.getElementById('security-answer').disabled = !this.value;
+        });
+        
+        // Simple script to calculate age from birthdate (not part of validation requirements)
+        document.getElementById('birthdate').addEventListener('change', function() {
+            if (this.value) {
+                const birthDate = new Date(this.value);
+                const ageDifMs = Date.now() - birthDate.getTime();
+                const ageDate = new Date(ageDifMs);
+                const age = Math.abs(ageDate.getUTCFullYear() - 1970);
+                document.getElementById('age').value = age;
+            }
+        });
+    </script>
+</body>
+</html>
